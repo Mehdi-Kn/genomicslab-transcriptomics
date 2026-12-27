@@ -1,5 +1,19 @@
 # 08 · Bulk and small RNA transcriptomics
 
+## Colorectal cancer · Paired differential expression
+
+Across 18 patients, 850 genes had higher RNA abundance and 1,817 had lower abundance in primary tumors than in matched normal colon at Benjamini–Hochberg FDR < 0.05 and absolute log₂ fold change ≥ 1. The full edgeR analysis starts with 36 public count libraries.
+
+[Study walkthrough and reproduction instructions](medical/README.md) · [Data](medical/data/) · [Results](medical/results/tables/) · [All 2,667 DEGs](medical/results/tables/DEGs.tsv) · [Top ten](medical/results/tables/top10.tsv)
+
+![Which genes changed?](medical/results/figures/volcano.png)
+
+![What do the ten leading genes show?](medical/results/figures/top10_heatmap.png)
+
+---
+
+## Additional teaching material
+
 [Interactive experiment](https://mehdi-kn.github.io/genomicslab/website/public/08-transcriptomics.html#reasoning) · [Full tutorial](https://mehdi-kn.github.io/genomicslab/website/modules/08-transcriptomics.html) · [Course](https://mehdi-kn.github.io/genomicslab/)
 
 ## Which threshold recovers the drought result?
