@@ -1,10 +1,13 @@
-name: Reproduce study
+name: Reproduce drought and teaching exercises
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
   reproduce:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: examples/arabidopsis-drought
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
