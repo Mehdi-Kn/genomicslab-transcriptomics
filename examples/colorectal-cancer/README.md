@@ -9,7 +9,7 @@ Across 18 patients, 850 genes had higher RNA abundance and 1,817 had lower abund
 From the repository root on macOS or Linux, run the following in a shell with Conda available.
 
 ```bash
-cd medical
+cd examples/colorectal-cancer
 conda env create -f environment.yml
 conda activate paired-colon
 python -m pip install -r requirements.txt
