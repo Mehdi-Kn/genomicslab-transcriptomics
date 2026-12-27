@@ -1,0 +1,47 @@
+{
+  "course": "https://github.com/Mehdi-Kn/genomicslab/tree/de5f8d10df63724e44eca9c96df3f6c636b3d0f1",
+  "commands": [
+    [
+      "python",
+      "modules/advanced/run.py",
+      "08"
+    ],
+    [
+      "python",
+      "scripts/illustrate.py"
+    ],
+    [
+      "python",
+      "modules/practice/run.py",
+      "08"
+    ],
+    [
+      "python",
+      "modules/practice/figures.py"
+    ],
+    [
+      "python",
+      "modules/public/run.py"
+    ],
+    [
+      "python",
+      "modules/public/sensitivity.py"
+    ],
+    [
+      "python",
+      "scripts/site.py"
+    ]
+  ],
+  "tables": {
+    "rna.tsv": "4e6359a7f5f1fea0ffab986e2fe185e8c25db55181afeec49c186b8dad7891e0",
+    "practice08.tsv": "811bb1a46c003b6f26591473f9f6f0ca02beb667fafabde167853cbe530c584f",
+    "drought_sensitivity.tsv": "9b7c7c82c1092c4dff0c013fa6024742e263fb1e888b6f983b79caf20aa0ad36",
+    "public08.tsv": "8658d970638db8a314fe0de047ca95736363e362514ae9e2e35621c3721a2621"
+  },
+  "figures": [
+    "concept08.png",
+    "lesson08.png",
+    "practice08.png",
+    "public08.png"
+  ]
+}

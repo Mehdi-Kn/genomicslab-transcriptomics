@@ -1,0 +1,9 @@
+assay	sample	feature_count	library_total	cpm
+bulk	A1	20	10000	2000.0
+bulk	A2	60	20000	3000.0
+bulk	B1	80	20000	4000.0
+bulk	B2	180	30000	6000.0
+small	A1	10	1000	10000.0
+small	A2	30	2000	15000.0
+small	B1	20	2000	10000.0
+small	B2	60	4000	15000.0

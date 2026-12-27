@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.Rhistory
+.RData
+.venv/
+.env
+*.fastq*
+*.bam
+*.vcf*

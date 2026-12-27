@@ -1,0 +1,27 @@
+<script>
+(() => {
+  const form = document.getElementById("drought");
+  if (!form) return;
+  const rows = JSON.parse(document.getElementById("drought-counts").textContent);
+  const format = n => n.toLocaleString('en-US');
+  const reference = rows.find(r => r.p_below === .01 && r.min_abs_log2fc === 1);
+  function update() {
+    const row = rows.find(r => r.p_below === Number(form.elements.cutoff.value)
+      && r.min_abs_log2fc === Number(form.elements.effect.value));
+    const delta = row.genes - reference.genes;
+    form.querySelector('output').textContent = format(row.genes) + ' genes from '
+      + format(row.comparisons) + ' comparisons · '
+      + (delta === 0 ? 'Matches the published count' :
+        format(Math.abs(delta)) + (delta < 0 ? ' fewer' : ' more') + ' than the published count');
+    for (const key of ['one_day', 'repeated', 'both_signs']) {
+      const line = form.querySelector('[data-key="'+key+'"]');
+      line.querySelector('strong').textContent = format(row[key]);
+      line.querySelector('progress').value = row[key] / row.genes;
+    }
+  }
+  form.addEventListener('change', update);
+  form.querySelector('button').addEventListener('click', () => { form.reset(); update(); });
+  update();
+  form.hidden = false;
+})();
+</script>

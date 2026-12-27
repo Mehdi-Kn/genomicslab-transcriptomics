@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulk and small RNA transcriptomics</title><style>body{font:17px/1.55 system-ui;color:#18384b;margin:1.2rem auto;padding:0 1rem;max-width:760px}img{width:100%}a{color:#12675a}button,select{font:inherit;cursor:pointer}*{box-sizing:border-box}h1{line-height:1.1}li{margin-bottom:.6rem}
+#drought { padding: 1.1rem; border: 1px solid #b5d4cd; border-radius: .75rem; background: #f5fbfa; }
+#drought .gl-settings { display: flex; gap: 1rem; flex-wrap: wrap; }
+#drought label, #drought output { display: block; margin-bottom: .85rem; }
+#drought select { display: block; padding: .4rem; margin-top: .3rem; border-radius: .3rem; }
+#drought output { font-weight: 700; color: #115952; }
+#drought strong { float: right; font-variant-numeric: tabular-nums; }
+#drought progress { display: block; width: 100%; accent-color: #146965; }
+#drought [data-key="both_signs"] progress { accent-color: #ab4928; }
+
+[data-reasoning] { padding: 1.15rem; border: 1px solid #a9d1c8; border-radius: .9rem; background: #f4faf8; color: #153f42; }
+[data-reasoning] label, [data-reasoning] output { display: block; font-weight: 650; }
+[data-reasoning] select { display: block; margin: .45rem 0; width: 100%; padding: .65rem; background: white; color: #163d41; border: 1px solid #688581; border-radius: .4rem; }
+[data-reasoning] output { margin: .9rem 0 1.25rem; padding: .7rem; border-left: 4px solid #17746a; background: #dfefeb; font-variant-numeric: tabular-nums; }
+[data-reasoning] legend { font-size: 1.08rem; font-weight: 650; }
+[data-reasoning] fieldset button { display: block; text-align: left; width: 100%; margin: .45rem 0; padding: .7rem; background: white; border: 1px solid #709d96; color: #124c48; border-radius: .45rem; }
+[data-reasoning] fieldset button:hover, [data-reasoning] button[aria-pressed=true] { color: white; background: #14665e; }
+[data-reasoning] details { margin-bottom: 1rem; }
+[data-reasoning] summary { font-weight: 650; cursor: pointer; }
+</style>
+<main><a href="index.html">All experiments</a><h1>Bulk and small RNA transcriptomics</h1>
+<img src="../figures/public08.png" alt="Public results for Bulk and small RNA transcriptomics">
+<p><a href="../tables/public08.tsv">Result table</a></p><h2>Change the drought thresholds</h2><p>Both directions is a subset of repeated genes. Each bar uses all selected genes as its denominator.</p><form id="drought" hidden>
+  <div class="gl-settings">
+    <label>Adjusted P below
+      <select name="cutoff"><option>0.001</option><option>0.005</option><option selected>0.01</option><option>0.025</option><option>0.05</option></select>
+    </label>
+    <label>Minimum absolute log₂ change
+      <select name="effect"><option value="1" selected>1 (twofold)</option><option value="1.5">1.5 (≈2.83-fold)</option><option value="2">2 (fourfold)</option><option value="3">3 (eightfold)</option></select>
+    </label>
+  </div>
+  <output aria-live="polite"></output>
+  <label data-key="one_day">One day only <strong></strong><progress max="1"></progress></label>
+  <label data-key="repeated">Two or more days <strong></strong><progress max="1"></progress></label>
+  <label data-key="both_signs">Both directions across days <strong></strong><progress max="1"></progress></label>
+  <button type="button" class="btn btn-outline-secondary">Restore published settings</button>
+</form>
+<script type="application/json" id="drought-counts">[{"p_below": 0.001, "min_abs_log2fc": 1, "comparisons": 23869, "genes": 11040, "one_day": 3469, "repeated": 7571, "both_signs": 243}, {"p_below": 0.001, "min_abs_log2fc": 1.5, "comparisons": 17606, "genes": 8949, "one_day": 3261, "repeated": 5688, "both_signs": 101}, {"p_below": 0.001, "min_abs_log2fc": 2, "comparisons": 12081, "genes": 6609, "one_day": 2662, "repeated": 3947, "both_signs": 27}, {"p_below": 0.001, "min_abs_log2fc": 3, "comparisons": 6172, "genes": 3608, "one_day": 1551, "repeated": 2057, "both_signs": 3}, {"p_below": 0.005, "min_abs_log2fc": 1, "comparisons": 27117, "genes": 12094, "one_day": 3541, "repeated": 8553, "both_signs": 398}, {"p_below": 0.005, "min_abs_log2fc": 1.5, "comparisons": 19101, "genes": 9487, "one_day": 3343, "repeated": 6144, "both_signs": 159}, {"p_below": 0.005, "min_abs_log2fc": 2, "comparisons": 12811, "genes": 6890, "one_day": 2718, "repeated": 4172, "both_signs": 47}, {"p_below": 0.005, "min_abs_log2fc": 3, "comparisons": 6406, "genes": 3698, "one_day": 1571, "repeated": 2127, "both_signs": 4}, {"p_below": 0.01, "min_abs_log2fc": 1, "comparisons": 28454, "genes": 12523, "one_day": 3553, "repeated": 8970, "both_signs": 489}, {"p_below": 0.01, "min_abs_log2fc": 1.5, "comparisons": 19654, "genes": 9691, "one_day": 3366, "repeated": 6325, "both_signs": 197}, {"p_below": 0.01, "min_abs_log2fc": 2, "comparisons": 13065, "genes": 6991, "one_day": 2740, "repeated": 4251, "both_signs": 65}, {"p_below": 0.01, "min_abs_log2fc": 3, "comparisons": 6487, "genes": 3735, "one_day": 1580, "repeated": 2155, "both_signs": 6}, {"p_below": 0.025, "min_abs_log2fc": 1, "comparisons": 30044, "genes": 12971, "one_day": 3525, "repeated": 9446, "both_signs": 628}, {"p_below": 0.025, "min_abs_log2fc": 1.5, "comparisons": 20252, "genes": 9869, "one_day": 3360, "repeated": 6509, "both_signs": 242}, {"p_below": 0.025, "min_abs_log2fc": 2, "comparisons": 13350, "genes": 7078, "one_day": 2733, "repeated": 4345, "both_signs": 83}, {"p_below": 0.025, "min_abs_log2fc": 3, "comparisons": 6539, "genes": 3749, "one_day": 1570, "repeated": 2179, "both_signs": 8}, {"p_below": 0.05, "min_abs_log2fc": 1, "comparisons": 31089, "genes": 13250, "one_day": 3506, "repeated": 9744, "both_signs": 750}, {"p_below": 0.05, "min_abs_log2fc": 1.5, "comparisons": 20658, "genes": 9996, "one_day": 3380, "repeated": 6616, "both_signs": 285}, {"p_below": 0.05, "min_abs_log2fc": 2, "comparisons": 13546, "genes": 7140, "one_day": 2743, "repeated": 4397, "both_signs": 106}, {"p_below": 0.05, "min_abs_log2fc": 3, "comparisons": 6590, "genes": 3769, "one_day": 1574, "repeated": 2195, "both_signs": 10}]</script>
+<script>
+(() => {
+  const form = document.getElementById("drought");
+  if (!form) return;
+  const rows = JSON.parse(document.getElementById("drought-counts").textContent);
+  const format = n => n.toLocaleString('en-US');
+  const reference = rows.find(r => r.p_below === .01 && r.min_abs_log2fc === 1);
+  function update() {
+    const row = rows.find(r => r.p_below === Number(form.elements.cutoff.value)
+      && r.min_abs_log2fc === Number(form.elements.effect.value));
+    const delta = row.genes - reference.genes;
+    form.querySelector('output').textContent = format(row.genes) + ' genes from '
+      + format(row.comparisons) + ' comparisons · '
+      + (delta === 0 ? 'Matches the published count' :
+        format(Math.abs(delta)) + (delta < 0 ? ' fewer' : ' more') + ' than the published count');
+    for (const key of ['one_day', 'repeated', 'both_signs']) {
+      const line = form.querySelector('[data-key="'+key+'"]');
+      line.querySelector('strong').textContent = format(row[key]);
+      line.querySelector('progress').value = row[key] / row.genes;
+    }
+  }
+  form.addEventListener('change', update);
+  form.querySelector('button').addEventListener('click', () => { form.reset(); update(); });
+  update();
+  form.hidden = false;
+})();
+</script>
+</main></html>

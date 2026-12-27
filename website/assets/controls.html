@@ -1,0 +1,15 @@
+<form id="drought" hidden>
+  <div class="gl-settings">
+    <label>Adjusted P below
+      <select name="cutoff"><option>0.001</option><option>0.005</option><option selected>0.01</option><option>0.025</option><option>0.05</option></select>
+    </label>
+    <label>Minimum absolute log₂ change
+      <select name="effect"><option value="1" selected>1 (twofold)</option><option value="1.5">1.5 (≈2.83-fold)</option><option value="2">2 (fourfold)</option><option value="3">3 (eightfold)</option></select>
+    </label>
+  </div>
+  <output aria-live="polite"></output>
+  <label data-key="one_day">One day only <strong></strong><progress max="1"></progress></label>
+  <label data-key="repeated">Two or more days <strong></strong><progress max="1"></progress></label>
+  <label data-key="both_signs">Both directions across days <strong></strong><progress max="1"></progress></label>
+  <button type="button" class="btn btn-outline-secondary">Restore published settings</button>
+</form>
